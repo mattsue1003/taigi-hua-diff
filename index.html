@@ -4,7 +4,7 @@
 <meta name="claude:search" content="華語和台語講法差很多的 220 個日常詞教案，例如企鵝叫徛鵝、蜻蜓叫田嬰、膝蓋叫跤頭趺。每個詞有手繪水彩圖、教育部辭典台語用字、台羅與真人錄音，可以投影大字、玩四種聽音選圖遊戲、排課下載學習單與投影片。手繪臺灣海報風、米白紙張底色。">
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=LXGW+WenKai+TC:wght@400;700&family=Amatic+SC:wght@400;700&family=Noto+Serif+TC:wght@500;700;900&family=Noto+Sans+TC:wght@400;500;700&family=Charis+SIL:ital,wght@0,400;0,700;1,400&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Iansui&family=Amatic+SC:wght@400;700&family=Noto+Serif+TC:wght@500;700;900&family=Noto+Sans+TC:wght@400;500;700&family=Charis+SIL:ital,wght@0,400;0,700;1,400&display=swap">
 <style>
 /* 版面：茄芷袋（紅白藍綠條紋）＋藍色雙框大標；俗諺卡像一張張字帖；投影模式全螢幕大字 */
 :root{
@@ -448,6 +448,17 @@ img.pic.mini{display:inline-block;width:30px;height:30px;vertical-align:middle;b
 .reveal .han{font-family:var(--hand)}
 .card.cov .q{visibility:hidden}
 .brand h1{white-space:nowrap;font-size:clamp(38px,5.6vw,74px);letter-spacing:.1em}
+
+.brand .tagline{font-family:var(--hand);font-weight:700;font-size:clamp(30px,3.9vw,52px);line-height:1.2;letter-spacing:.06em;margin:12px 0 0;color:var(--bag-r);white-space:nowrap}
+.brand .taglo{font-family:var(--lo);font-size:clamp(16px,1.5vw,20px);color:var(--ink);margin:2px 0 0}
+.brand .taglo span{font-family:var(--sans);font-size:.85em;color:var(--muted)}
+.why{border:1.5px solid var(--line);border-left:8px solid var(--bag-b);border-radius:12px;background:var(--card,transparent);padding:18px 24px;margin:0 0 22px}
+.why h2{font-family:var(--hand);font-size:clamp(24px,2.4vw,32px);margin:0 0 6px}
+.why p{font-size:clamp(17px,1.4vw,19px);line-height:1.8;margin:0 0 6px;max-width:none}
+.why p:last-child{margin-bottom:0}
+
+/* 芫荽 Iansui：教育部標準字形＋台語用字；文楷會把 真為教查 畫成舊字形 */
+:root{--hand:"Iansui","Noto Sans TC","Kaiti TC",sans-serif}
 </style>
 
 <header class="top">
@@ -459,7 +470,9 @@ img.pic.mini{display:inline-block;width:30px;height:30px;vertical-align:middle;b
       <div class="brand">
         <h1>台語按怎講</h1>
         <p class="en">Mandarin ≠ Taiwanese</p>
-        <p class="sub">華語、台語差真濟　220 個日常詞　教育部辭典用字・台羅・真人錄音・手繪圖</p>
+        <p class="tagline">華語、台語差真濟</p>
+        <p class="taglo">Huâ-gí, Tâi-gí tsha tsin tsē<span>（差很多）</span></p>
+        <p class="sub">220 個日常詞・教育部辭典用字・真人錄音・手繪圖</p>
       </div>
       <figure class="doodle d3"><img src="img/14531.webp" alt=""><figcaption>麒麟鹿<small>長頸鹿</small></figcaption></figure>
       <figure class="doodle d4"><img src="img/10132.webp" alt=""><figcaption>跤頭趺<small>膝蓋</small></figcaption></figure>
@@ -476,6 +489,11 @@ img.pic.mini{display:inline-block;width:30px;height:30px;vertical-align:middle;b
 
 <main class="wrap">
   <section class="view" id="v-browse">
+    <div class="why">
+      <h2>為什麼做這份教案？</h2>
+      <p>有些詞，華語和台語差很多，照華語的字直接唸，長輩聽起來反而不像台語。<b>企鵝</b>叫「徛鵝」，是站著的鵝；<b>蜻蜓</b>叫「田嬰」；<b>膝蓋</b>叫「跤頭趺」。這些詞長輩可能天天在說，年輕人卻不一定聽過。</p>
+      <p>所以把這類詞整理成看圖猜一猜：先看圖、說華語，再請長輩教大家台語怎麼講。長輩當老師，一邊回想、一邊聊以前的生活，也把台語傳下去。</p>
+    </div>
     <div class="filters">
       <div class="searchrow">
         <input type="search" id="q" placeholder="搜尋華語、台語或台羅，例如：膝蓋、田嬰、kha" aria-label="搜尋">
@@ -533,7 +551,7 @@ img.pic.mini{display:inline-block;width:30px;height:30px;vertical-align:middle;b
   <section class="view guide" id="v-guide" hidden>
     <section>
       <h2>這個資料庫怎麼用</h2>
-      <p>收錄 220 個「華語跟台語講法差很多」的日常詞，例如企鵝台語叫「徛鵝」（站著的鵝）、蜻蜓叫「田嬰」、長頸鹿叫「麒麟鹿」、膝蓋叫「跤頭趺」。每個詞都是用教育部《臺灣台語常用詞辭典》的「用華語查」找到的對應台語，用字、台羅和真人錄音都來自辭典。</p>
+      <p>收錄 220 個「華語跟台語講法差很多」的日常詞，例如企鵝台語叫「徛鵝」（站著的鵝）、蜻蜓叫「田嬰」、長頸鹿叫「麒麟鹿」、膝蓋叫「跤頭趺」。每個詞都用教育部《臺灣台語常用詞辭典》核對：先用「用華語查」找對應的台語，少數沒有直接列出的，再查台語詞條的釋義確認。用字、台羅和真人錄音都來自辭典。</p>
       <ul>
         <li>分成九類：身軀、動物、厝內物件、穿戴、人的稱呼、食物、時間天氣、日常話、出門。</li>
         <li>華語跟台語完全一樣的詞（像雨傘、褲子、路燈）沒有收；只差一個「仔」的也沒有收。</li>
@@ -562,7 +580,7 @@ img.pic.mini{display:inline-block;width:30px;height:30px;vertical-align:middle;b
     </section>
     <section>
       <h2>資料來源與授權</h2>
-      <p>台語詞目、台羅、釋義、例句與真人錄音來自<a href="https://sutian.moe.edu.tw/" target="_blank" rel="noopener">教育部臺灣台語常用詞辭典</a>（CC BY-ND 3.0 TW），對應華語用辭典的「用華語查」功能確認。圖是用 ChatGPT 依辭典描述生成的手繪水彩圖，只是示意。分類與帶領提問由愛迪樂職能治療所整理。</p>
+      <p>台語詞目、台羅、釋義、例句與真人錄音來自<a href="https://sutian.moe.edu.tw/" target="_blank" rel="noopener">教育部臺灣台語常用詞辭典</a>（CC BY-ND 3.0 TW），對應華語用辭典的「用華語查」和詞條釋義確認；一個詞有好幾個意思時，只列出跟華語對應的那一個。圖是用 ChatGPT 依辭典描述生成的手繪水彩圖，只是示意。分類與帶領提問由愛迪樂職能治療所整理。</p>
       <p>同系列：<a href="https://mattsue1003.github.io/taigi-word-db/" target="_blank" rel="noopener">臺語好詞</a>、<a href="https://mattsue1003.github.io/taiwan-food-db/" target="_blank" rel="noopener">好食台灣味</a>、<a href="https://mattsue1003.github.io/taigi-proverb-lessons/" target="_blank" rel="noopener">台語俗諺教案庫</a>。</p>
     </section>
   </section>
@@ -598,7 +616,7 @@ const store={get(k,d){try{const v=localStorage.getItem(k);return v?JSON.parse(v)
 let ITEMS,CATS,byId={};
 let state={cat:'all',q:'',shown:30};
 let picked=store.get('thd-picked',[]);
-let hideTw=store.get('thd-hide',false);
+let hideTw=store.get('thd-cover',true);
 (function(){const root=document.documentElement,btn=document.getElementById('themeBtn');
   const sun='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg>';
   const moon='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>';
@@ -670,7 +688,7 @@ function renderGrid(){
 function initBrowse(){
   catChips();renderGrid();
   $('#hideTw').checked=hideTw;
-  $('#hideTw').addEventListener('change',e=>{hideTw=e.target.checked;store.set('thd-hide',hideTw);renderGrid()});
+  $('#hideTw').addEventListener('change',e=>{hideTw=e.target.checked;store.set('thd-cover',hideTw);renderGrid()});
   $('#cats').addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b)return;state.cat=b.dataset.c;state.shown=30;catChips();renderGrid()});
   let t;$('#q').addEventListener('input',e=>{clearTimeout(t);t=setTimeout(()=>{state.q=e.target.value;state.shown=30;renderGrid()},150)});
   $('#moreBtn').addEventListener('click',()=>{state.shown+=30;renderGrid()});
